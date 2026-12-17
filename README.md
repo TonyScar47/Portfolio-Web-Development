@@ -11,7 +11,7 @@ My own site. It copies the look of my Linux desktop: same gaps, borders and colo
 - **Built with** Next.js 15, TypeScript and plain CSS, exported as static files on Cloudflare Pages
 - **No third-party requests**: fonts and images are served by the site itself
 - **Content Security Policy** generated at every build, with a hash for each inline script
-- **One data file** for projects, challenges and certificates, so adding one does not touch the pages
+- **One data file** for projects and certificates, so adding one does not touch the pages
 
 ## 🏋️ Michele Ferrulli, coaching
 
